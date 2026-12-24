@@ -1,0 +1,39 @@
+{
+  "network": "stellar-testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "tx_hash": "3a85ecd0360d0230461749a275c6e7b75d538981d1c22f65a0dffaebdae4b2b5",
+  "explorer_url": "https://stellar.expert/explorer/testnet/tx/3a85ecd0360d0230461749a275c6e7b75d538981d1c22f65a0dffaebdae4b2b5",
+  "ledger": 6419210,
+  "payer": "GDVSCW62WPYJIQLCUEJFXTZY6S4DL2KHLBPHYEVYA42FN4RASVNPVMJS",
+  "receipt": {
+    "booking_id": "NJ-20261228-001",
+    "total_usd": 120.0,
+    "xlm_price_usd": 0.25,
+    "total_xlm": "480.0000000",
+    "memo_type": "hash",
+    "memo_hash": "8252697d2e95c7cb43c05988fc56609c664f9e419dc73eea8a9bbfea602d317f",
+    "operations": [
+      {
+        "type": "payment",
+        "role": "guide",
+        "destination": "GDE43OJCUZYLB3HHRTS2VHIBJKBK3LFR2KJBZVDSQD62T2YDRZPJ5W6Q",
+        "asset": "native",
+        "amount_xlm": "240.0000000"
+      },
+      {
+        "type": "payment",
+        "role": "photographer",
+        "destination": "GBFYNYSOVC64N2T2JN5SI7GQO2R7TKNIEKVPBZJ3XGAK3NLZJNAAHIJU",
+        "asset": "native",
+        "amount_xlm": "144.0000000"
+      },
+      {
+        "type": "payment",
+        "role": "restaurant",
+        "destination": "GC4RSCFAGAAN43XKR2A5AT7RDD2CXC5F63QCCPW5NGQ5OKTLD6H6MWFX",
+        "asset": "native",
+        "amount_xlm": "96.0000000"
+      }
+    ]
+  }
+}
